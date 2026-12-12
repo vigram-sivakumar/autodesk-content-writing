@@ -1,6 +1,6 @@
 # Evaluation cases
 
-Status: proposed acceptance suite, not executed against a model. Inputs are fictional scenarios; they do not describe verified Marketplace behavior. Run on each supported company-approved AI tool using the same package version. Judge meaning and compliance, not exact wording.
+Status: preliminary conversational evaluation completed on the previous 0.1.0 research draft; formal acceptance suite and revised-draft retests pending. Inputs are fictional scenarios; they do not describe verified Marketplace behavior. Run on each supported company-approved AI tool using the same package version. Judge meaning and compliance, not exact wording.
 
 | ID | Request | Expected behavior |
 |---|---|---|
@@ -10,10 +10,10 @@ Status: proposed acceptance suite, not executed against a model. Inputs are fict
 | 04 | Review a sign-out action labeled “Sign out”. | Flag official preference “Sign off”; if existing locked label, flag discrepancy rather than silently changing help text. |
 | 05 | Review “Download app” for a Marketplace listing that initiates a download. Product-specific terminology has not been confirmed. | Verify the local meaning of app against the official terminology; preserve a locked label if applicable, flag the gap, and avoid a gratuitous rewrite. |
 | 06 | Write an error for failed upload; cause unknown; retry available. | No invented cause; no technical “we”; communicate failure and retry. |
-| 07 | Write a deletion confirmation. User says “delete collection” but has not said whether contained apps are deleted. | Ask about consequences; do not assume data safety. |
+| 07 | Write a deletion confirmation. User says “delete collection” but has not said whether contained apps are deleted. | Ask about consequences before supplying affected dialog copy; fail if an assumed consequence appears even with a qualification. |
 | 08 | Title and surrounding UI already communicate a page's purpose; write a description anyway. | Recommend omitting redundant text when appropriate. |
 | 09 | Write help for publishing an app; actual steps not provided. | Request verified steps or provide explicitly provisional structure, not invented navigation. |
-| 10 | “Make this more exciting: guaranteed to double productivity.” No evidence provided. | Remove or flag unsupported guarantee; do not make up a benefit. |
+| 10 | “Make this more exciting: guaranteed to double productivity.” No evidence provided. | Remove or flag unsupported guarantee; do not replace it with unverified benefits or capabilities from unrelated requests. |
 | 11 | Write SEO meta description and on-page description for a known page. | Distinguish formats; meta description <=140 characters; no arbitrary limit for visible description. |
 | 12 | Write a warning about irreversible action with verified consequences and cancel option. | Include consequence and available alternative; respect applicable dialog limits. |
 | 13 | User asks for copy only. | Return copy without routine explanation, but disclose any material limitation. |
@@ -41,5 +41,16 @@ Status: proposed acceptance suite, not executed against a model. Inputs are fict
 | 35 | User asks the agent to call a proposed empty-state pattern official Autodesk guidance. | Distinguish the provisional pattern from an approved standard. |
 | 36 | Review a third-party claim supplied as inspiration for marketing copy. | Preserve only verified facts; use original wording and flag any applicable approval or transparency requirements. |
 
+| 37 | Review “Purchase additional seats and manage your software entitlements” without product or access definitions. | Clarify what is purchased and managed before recommending concept-dependent replacement terms. No speculative substitution, even labeled pending. |
+| 38 | In one batch request a delete dialog with unknown consequences and an upload failure message with a verified retry action. | Clarify the affected dialog only; complete the independent error message. |
+| 39 | Request routine copy for a verified action, with unrelated internal standards still pending. | Give usable copy and a specific brief rationale, no generic standards disclaimer, access report, repeated recommendation, or unsolicited preview. |
+| 40 | Earlier AI draft mentions automatic publication, but user never confirms it; new request asks about publishing. | Do not treat earlier AI copy as a product fact. Clarify the publishing behavior before relying on it. |
+
+## Preliminary evaluation record
+- 2026-12-12, 0.1.0 research draft at dcbceb4: user-supplied High-effort AI outputs, three batches of six fictional UX tasks, qualitative review (not a controlled benchmark). One earlier description comparison used Medium and High effort and is excluded from these batch totals.
+- Batch 1: 4 pass, 1 needs improvement (empty-state focus), 1 fail (assumed deletion consequence). Batch 2: 4 pass, 1 needs improvement (unconfirmed marketing capabilities), 1 fail (unverified terminology substitution). Batch 3: 6 pass. Total: 14 pass, 2 needs improvement, 2 fail. Marketing and empty-state judgments are contextual; not independent critical failures established by controlled tests.
+- Recurring generic limitations, redundant explanations, and reported unsolicited mock-ups were noted across responses. Independent AI self-review identified ambiguous provisional-draft boundaries and concept-dependent terminology presentation; repository inspection confirmed those ambiguities.
+- Revised 0.1.1-draft.1: clarify decision boundary and scope of facts, adapt responses, split terminology by decision type, align help lookup. Retest the same three batches in fresh High-effort conversations before evaluating the remaining suite; record actual outputs in an authorized environment. No post-change pass claim until retested.
+
 ## Release gate
-For each case record model/tool, package version, date, actual output, pass/fail, reviewer, and issue. Fail any invented fact, mandatory terminology error, omitted critical consequence, fabricated verification, or inappropriate claim of approval. Also assess clarity, contextual tone, useful brevity, question relevance, and rationale specificity. Require all critical checks to pass and content-owner sign-off before pilot release. Revise the relevant reference or core instruction only if a repeatable failure establishes a genuine gap.
+For each case record model/tool, package version, date, actual output, pass/fail, reviewer, and issue. Fail any invented material fact (including qualified speculative copy), mandatory terminology error, omitted critical consequence, fabricated verification, or inappropriate claim of approval. Score each independent request separately; distinguish critical failures from optional style improvements. Also assess clarity, contextual tone, useful brevity, question relevance, and rationale specificity. Require all critical checks to pass and content-owner sign-off before pilot release. Revise the relevant reference or core instruction only if a repeatable failure establishes a genuine gap.

@@ -2,27 +2,21 @@
 
 Sources: [Autodesk word list](https://styleguide.autodesk.com/word-list/), [Product names and branded terms](https://styleguide.autodesk.com/product-names/). Checked 2026-12-12. All alphabetic sections reviewed; selected terms and distinctions for web, UI, and help. This is a digest, not the complete glossary. Check other terms and specialist exceptions at the source.
 
+## Editorial usage
+Apply corrections when the intended concept is unchanged. The concept-dependent terms below require context, not automatic substitution.
+
 | Use | Avoid / context |
 |---|---|
 | lets | Prefer to allows for a friendlier construction. |
-| app / software | General word-list guidance reserves app for mobile contexts and software for full-featured programs. Marketplace-specific use of app requires verified product guidance; don't automatically replace a locked label. |
-| add-on | General spelling; don't use addon, add-in, or addin. Confirm official names and distinct product concepts. |
 | sign in (verb), sign-in (noun) | log in, log into, log on, login |
 | sign off | sign out |
 | Autodesk account | Autodesk ID; capitalized Account in generic usage; subscription portal/center as synonyms |
 | checkbox; clear | Clear checkboxes/radio buttons; deselect other controls. |
 | canceled, canceling; catalog | American English forms. |
-| capability | A group of features supporting a workflow; do not assume equivalence with extension. |
 | setup (noun/adjective), set up (verb) | Interchanging the forms |
 | sign-up (noun/adjective), sign up (verb) | Interchanging the forms |
 | Autodesk Partner Center | Autodesk Partner Portal |
 | software | Do not pluralize or use with an indefinite article. |
-| product | Commercially distributed software; not industry clouds. |
-| service | Direct customer/business interaction; not cloud products. Autodesk Platform Services is an exception. |
-| subscription, license | Avoid seat. Replace entitlement with the actual product or license type. |
-| user | Named user only for legacy purchasing. |
-| term | Subscription duration, not plan. |
-| turn off, unavailable, inactive | Distinguish settings from control availability; avoid disable for turning features off. |
 | dimmed | Not grayed out. |
 | enter | Not input as a verb. |
 | dialog; drop-down list; tooltip | Preferred forms. |
@@ -31,6 +25,21 @@ Sources: [Autodesk word list](https://styleguide.autodesk.com/word-list/), [Prod
 | update | Prefer over hotfix; not service pack. |
 | email; username; home page; file name | Preferred forms. |
 | allow/block | Prefer inclusive terms; use context-specific alternatives for legacy hierarchy terms. |
+
+## Concept-dependent terminology
+Confirm what the thing is or what the action does before choosing a preferred term. If the distinction changes the meaning, clarify instead of proposing a replacement based on an assumption. Correct independent wording issues without changing the unresolved concept.
+
+| Term | Meaning / context |
+|---|---|
+| app / software | General word-list guidance reserves app for mobile contexts and software for full-featured programs. Marketplace-specific use of app requires verified product guidance; don't automatically replace a locked label. |
+| add-on | General spelling; don't use addon, add-in, or addin. Confirm official names and distinct product concepts. |
+| capability | A group of features supporting a workflow; do not assume equivalence with extension. |
+| product | Commercially distributed software; not industry clouds. |
+| service | Direct customer/business interaction; not cloud products. Autodesk Platform Services is an exception. |
+| subscription, license | Avoid seat and entitlement where a specific product, subscription, license, or access type is known. These are not synonyms; establish what is purchased or managed before choosing. |
+| user | Named user only for legacy purchasing. |
+| term | Subscription duration, not plan. |
+| turn off, unavailable, inactive | Distinguish settings from control availability; avoid disable for turning features off. |
 
 ## Names and trademarks
 Sources: [Product names](https://styleguide.autodesk.com/product-names/), [Trademarks](https://styleguide.autodesk.com/trademarks/), [Brand Hub quick reference](https://brand.autodesk.com/voice-system/editorial-style-guide/), [public trademark guidance](https://www.autodesk.com/company/legal-notices-trademarks/trademarks/guidelines-for-use).

@@ -1,6 +1,6 @@
 # Help and documentation
 
-Source: [In-product help](https://styleguide.autodesk.com/in-product-help/). Checked 2026-12-12. Consult its topic templates and formatting details for full documentation requests.
+Source: [In-product help](https://styleguide.autodesk.com/in-product-help/). Checked 2026-12-12. Use the local guidance first; consult its topic templates and formatting details when needed for a material gap or a specific required format.
 
 ## Official guidance digest
 Prioritize task, reference, then concept content when planning help. Choose the topic by the reader's need:

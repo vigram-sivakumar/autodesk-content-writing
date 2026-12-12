@@ -23,6 +23,7 @@ The confirmation guidance and general button guidance must be reconciled by cont
 For web CTAs, use a specific verb, sentence case, and no terminal punctuation. Avoid vague standalone CTAs and link text; name the destination or action. Use sentence case for form labels. Keep visible page descriptions distinct from search metadata. Browser titles: title case, max 60 characters. Meta descriptions: complete sentences with relevant keywords, max 140 characters; include Autodesk if absent from browser title. Alt text: describe meaningful images or functional destinations; leave decorative images empty; max 128 characters. Consult the full source for exceptions. For meaningful images, describe what matters rather than repeating nearby copy. For promotions, communicate verified limitations; route legal claims to the appropriate reviewer.
 
 ## Proposed web application patterns (pending content-team approval)
+Use these as provisional defaults only where approved component guidance is unavailable; do not cite them as official standards.
 | Surface | Approach |
 |---|---|
 | Page title | Name the destination or task; do not force marketing language. |

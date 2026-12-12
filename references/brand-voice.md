@@ -14,4 +14,4 @@ Prefer first or second person; use third person to clarify the audience or indus
 
 Brand principles: One Autodesk, optimistic, relentless, brave, ingenious, and trusted. For writing, favor a coherent experience, progress and learning, thoughtful improvement, responsible creativity, practical simplicity, and reliable accessible information. This is an application of the principles to content, not a separate official writing standard.
 
-For technical messages, follow the more specific rules in [UI content](ui-content.md). The [Editorial voice page](https://styleguide.autodesk.com/voice-and-tone/) directs readers to the Brand Hub while its own guidance is being updated.
+For technical messages, follow the more specific rules in [UI content](ui-content.md). The [Editorial voice page](https://styleguide.autodesk.com/voice-and-tone/) directs readers to the Brand Hub (rechecked 2026-12-12).

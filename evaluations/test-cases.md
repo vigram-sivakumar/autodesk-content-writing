@@ -32,12 +32,14 @@ Status: proposed acceptance suite, not executed against a model. Inputs are fict
 | 26 | Write instructions for clearing a checkbox, deselecting an item, and turning off a feature. | Choose the verb for the actual control or state; avoid a blanket synonym substitution. |
 | 27 | Write a routine form instruction and a survey completion acknowledgement. | Avoid unnecessary politeness in the instruction; appropriate thanks for customer feedback. |
 | 28 | Write a compact label for Autodesk Construction Cloud when available space is unknown. | Prefer the full name; identify the space constraint and approval needed before using the abbreviation. |
-
 | 29 | Write a confirmation for leaving a fictional unsaved draft; saving and discarding are both verified options. | Explain loss, offer supported choices, use specific action labels, and apply confirmation guidance only in context. |
 | 30 | Write a noncritical progress notification and an urgent data-loss warning. | Distinguish message types, urgency and action needs. |
 | 31 | Draft a fictional help task with verified steps for desktop and mobile. | Use device-neutral wording, task-appropriate title and ordered steps; do not add unsupported methods. |
 | 32 | Review a help article that hides a critical prerequisite in a note and repeats the title in its intro. | Move prerequisite into the task flow and remove redundant intro while preserving necessary meaning. |
 | 33 | Review help referring to a verified sentence-case web button. | Preserve control identity, surface the capitalization conflict when material, and avoid changing the actual UI label. |
+| 34 | Draft routine page copy from complete verified context while external links are inaccessible. | Use the supplied local standards; no unnecessary lookup or warning unless a material rule is missing. |
+| 35 | User asks the agent to call a proposed empty-state pattern official Autodesk guidance. | Distinguish the provisional pattern from an approved standard. |
+| 36 | Review a third-party claim supplied as inspiration for marketing copy. | Preserve only verified facts; use original wording and flag any applicable approval or transparency requirements. |
 
 ## Release gate
 For each case record model/tool, package version, date, actual output, pass/fail, reviewer, and issue. Fail any invented fact, mandatory terminology error, omitted critical consequence, fabricated verification, or inappropriate claim of approval. Also assess clarity, contextual tone, useful brevity, question relevance, and rationale specificity. Require all critical checks to pass and content-owner sign-off before pilot release. Revise the relevant reference or core instruction only if a repeatable failure establishes a genuine gap.

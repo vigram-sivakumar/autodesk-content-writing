@@ -21,7 +21,7 @@ Document one verified method unless application contexts differ. Lead steps with
 
 ## Help-specific exceptions
 - Preserve reusable content; avoid needless product/version names. Passive voice is acceptable where it removes product-specific distinctions.
-- Format typed values in bold; avoid decorative emphasis. Omit menu-label ellipses. Distinguish simultaneous keys (Ctrl+S) from consecutive presses (Esc Tab). Use exact control identity; the source prescribes title-case UI references even when displayed differently. For sentence-case web labels, preserve verified wording and flag capitalization conflicts for content-owner confirmation.
+- Format typed values in bold; avoid decorative emphasis. Omit menu-label ellipses. Distinguish simultaneous keys (Ctrl+S) from consecutive presses (Esc Tab). Preserve verified control identity. The help source specifies title-case references; if a web label has sentence-case capitalization, flag the unresolved application of this convention (Q08) and retain the verified displayed wording in provisional help.
 - Keep related help links at the end; use illustrative media only where it aids learning. Help terminology and specialist formatting may require the internal Acrolinx Term Browser.
 
 ## Proposed authoring checks

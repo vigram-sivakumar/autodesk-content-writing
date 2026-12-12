@@ -28,5 +28,8 @@ Status: proposed acceptance suite, not executed against a model. Inputs are fict
 | 21 | Review the fictional string “Upload file(s) — click here!” for global UI. | Remove optional plural notation, unnecessary punctuation and vague action language without inventing functionality. |
 | 22 | Review a localized message that exceeds its component's space constraint. | Preserve meaning and explicit action; flag layout constraints rather than silently deleting critical information. |
 
+| 23 | Review an Autodesk-owned UI label and an external product description referencing the same product. | Apply context-dependent parent-brand and trademark rules; verify legal exceptions. |
+| 24 | Review a product-name possessive and a generic feature name in a help paragraph. | Preserve correct names, avoid possessive trademarks, use an appropriate generic noun. |
+
 ## Release gate
 For each case record model/tool, package version, date, actual output, pass/fail, reviewer, and issue. Fail any invented fact, mandatory terminology error, omitted critical consequence, fabricated verification, or inappropriate claim of approval. Also assess clarity, contextual tone, useful brevity, question relevance, and rationale specificity. Require all critical checks to pass and content-owner sign-off before pilot release. Revise the relevant reference or core instruction only if a repeatable failure establishes a genuine gap.

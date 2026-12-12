@@ -220,6 +220,14 @@ Sources: [In-product messages](https://styleguide.autodesk.com/in-product-messag
 
 For these message dialogs, keep critical details in the body and avoid repeating the optional title. Target a 3–5 word title (max 50 characters), main text max 30 words/200 characters, optional expanded text max 35 words/250 characters, and 1–2 word buttons (max 20 characters). Sentence case; no terminal punctuation on buttons or non-question titles. These English limits may vary in localized content. Optional help links: 2–10 words, max 50 characters; use only when additional instructions are needed. Use we only for a human Autodesk action, not a technical failure. Avoid vague Continue or OK actions where a specific action fits. Check current Weave button content patterns (internal access required).
 
+### Message-specific decisions
+- Notification: keep urgent or mandatory actions out of informational notices; mention preferences only if supported.
+- Confirmation: explain what proceeding means; ask about the specific action, not generic certainty. Match the primary action to the title. The guide recommends an anyway qualifier where proceeding despite a consequence; verify the applicable Weave pattern and available alternatives. Suggest saving first only if supported and required inputs are complete.
+- Warning: explain the risk and safer option before commitment; avoid a generic warning prefix.
+- Error: identify the affected operation, avoid blame and apology-led openings; omit diagnostic codes unless useful for recovery. Make recovery self-contained when possible.
+
+The confirmation guidance and general button guidance must be reconciled by context, not by always using Continue anyway. The desktop cloud message repository and Weave button patterns require authorized access. Do not assume desktop dialog constraints govern every web component.
+
 For web CTAs, use a specific verb, sentence case, and no terminal punctuation. Avoid vague standalone CTAs and link text; name the destination or action. Use sentence case for form labels. Keep visible page descriptions distinct from search metadata. Browser titles: title case, max 60 characters. Meta descriptions: complete sentences with relevant keywords, max 140 characters; include Autodesk if absent from browser title. Alt text: describe meaningful images or functional destinations; leave decorative images empty; max 128 characters. Consult the full source for exceptions. For meaningful images, describe what matters rather than repeating nearby copy. For promotions, communicate verified limitations; route legal claims to the appropriate reviewer.
 
 ## Proposed web application patterns (pending content-team approval)
@@ -246,12 +254,27 @@ Use only components and actions that exist. Do not impose dialog limits on unrel
 
 Source: [In-product help](https://styleguide.autodesk.com/in-product-help/). Checked 2026-12-12. Consult its topic templates and formatting details for full documentation requests.
 
-Choose the topic by the reader's need:
+## Official guidance digest
+Prioritize task, reference, then concept content when planning help. Choose the topic by the reader's need:
 - Task: help complete a defined goal; aim for 500 words or fewer.
 - Concept: explain a focused subject; aim for 1,000 words or fewer.
 - Reference: organize options and facts for fast lookup; group related entries.
 
 Write short, modular text for the appropriate audience. Use general input verbs such as select when instructions apply to multiple devices. Include optional short descriptions only when they add context beyond the title. For scannability, aim for seven or fewer steps (nine as the usual upper bound), seven bullets per list, and short sentences (up to 25 words); these are guidance, not universal absolutes. In help, prefer start to launch.
+
+| Topic | Title convention (help only) |
+|---|---|
+| Task / umbrella task | Infinitive: To export a report; group closely related actions. |
+| Concept | About report filters |
+| Reference | Report filter reference |
+| Workflow / tutorial | Explicitly identify Workflow or Tutorial; see source for exceptions. |
+
+Document one verified method unless application contexts differ. Lead steps with conditions, then imperative actions. Omit obvious outcomes. Keep necessary prerequisites and risks in the body, not incidental notes. Additional scannability targets: five sections, paragraphs up to 150 words/six sentences, five nested choices per step. Flex when needed for comprehension.
+
+## Help-specific exceptions
+- Preserve reusable content; avoid needless product/version names. Passive voice is acceptable where it removes product-specific distinctions.
+- Format typed values in bold; avoid decorative emphasis. Omit menu-label ellipses. Distinguish simultaneous keys (Ctrl+S) from consecutive presses (Esc Tab). Use exact control identity; the source prescribes title-case UI references even when displayed differently. For sentence-case web labels, preserve verified wording and flag capitalization conflicts for content-owner confirmation.
+- Keep related help links at the end; use illustrative media only where it aids learning. Help terminology and specialist formatting may require the internal Acrolinx Term Browser.
 
 ## Proposed authoring checks
 - Task: prerequisites when necessary, verified ordered steps, expected outcome when useful.

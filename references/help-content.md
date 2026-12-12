@@ -2,12 +2,27 @@
 
 Source: [In-product help](https://styleguide.autodesk.com/in-product-help/). Checked 2026-12-12. Consult its topic templates and formatting details for full documentation requests.
 
-Choose the topic by the reader's need:
+## Official guidance digest
+Prioritize task, reference, then concept content when planning help. Choose the topic by the reader's need:
 - Task: help complete a defined goal; aim for 500 words or fewer.
 - Concept: explain a focused subject; aim for 1,000 words or fewer.
 - Reference: organize options and facts for fast lookup; group related entries.
 
 Write short, modular text for the appropriate audience. Use general input verbs such as select when instructions apply to multiple devices. Include optional short descriptions only when they add context beyond the title. For scannability, aim for seven or fewer steps (nine as the usual upper bound), seven bullets per list, and short sentences (up to 25 words); these are guidance, not universal absolutes. In help, prefer start to launch.
+
+| Topic | Title convention (help only) |
+|---|---|
+| Task / umbrella task | Infinitive: To export a report; group closely related actions. |
+| Concept | About report filters |
+| Reference | Report filter reference |
+| Workflow / tutorial | Explicitly identify Workflow or Tutorial; see source for exceptions. |
+
+Document one verified method unless application contexts differ. Lead steps with conditions, then imperative actions. Omit obvious outcomes. Keep necessary prerequisites and risks in the body, not incidental notes. Additional scannability targets: five sections, paragraphs up to 150 words/six sentences, five nested choices per step. Flex when needed for comprehension.
+
+## Help-specific exceptions
+- Preserve reusable content; avoid needless product/version names. Passive voice is acceptable where it removes product-specific distinctions.
+- Format typed values in bold; avoid decorative emphasis. Omit menu-label ellipses. Distinguish simultaneous keys (Ctrl+S) from consecutive presses (Esc Tab). Use exact control identity; the source prescribes title-case UI references even when displayed differently. For sentence-case web labels, preserve verified wording and flag capitalization conflicts for content-owner confirmation.
+- Keep related help links at the end; use illustrative media only where it aids learning. Help terminology and specialist formatting may require the internal Acrolinx Term Browser.
 
 ## Proposed authoring checks
 - Task: prerequisites when necessary, verified ordered steps, expected outcome when useful.

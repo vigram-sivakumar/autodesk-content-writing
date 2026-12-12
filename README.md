@@ -5,7 +5,7 @@ Version: 0.1.0 · Status: pilot draft · Public sources checked: 2026-12-12
 An AI content design skill for Autodesk customer-facing web experiences, Marketplace UI and help content. This is a proposed working package, not an Autodesk-approved standard. Human approval remains required.
 
 ## Use
-- In an Autodesk-approved tool that supports Agent Skills, install the `autodesk-content-writer` directory according to that tool's instructions.
+- In an Autodesk-approved tool that supports Agent Skills, install this repository directory according to that tool's instructions.
 - In an approved chat tool without skill support, attach the generated [autodesk-content-writer-portable.md](autodesk-content-writer-portable.md). Alternatively attach all three core files and relevant references. Say: “Use the attached content-writing skill for this conversation.”
 - Then describe the task naturally. A title, user goal, available actions and constraints are usually enough. For a review, include the existing copy and surrounding context if available.
 - Example: “Write a description for Published apps. Publishers can edit app details and see publication status.”
@@ -33,4 +33,4 @@ For each update: identify the actual failure or source change, confirm authority
 Confirm internal Weave content patterns, Marketplace terms and product facts, internal AI/data policies, and content approval routes. Assign owners and test across the actual approved tools. The public guidance is selectively summarized, not a full offline mirror; specialist cases require the original source. Do not represent this pilot as official Autodesk policy.
 
 ## Repository scope
-This public repository contains only public-source summaries and proposed guidance. Do not commit internal Autodesk information, customer data, proprietary examples, or unpublished product knowledge. Move to an organization-approved private repository before adding internal references.
+This public repository contains only public-source summaries and proposed guidance. Keep internal Autodesk information, customer data, proprietary examples, and unpublished product knowledge in authorized company systems.

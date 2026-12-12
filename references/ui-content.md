@@ -1,0 +1,31 @@
+# UI and web content
+
+## Official guidance digest
+Sources: [In-product messages](https://styleguide.autodesk.com/in-product-messages/), [Usage and style](https://styleguide.autodesk.com/usage-and-style/). Checked 2026-12-12.
+
+| Message | Purpose and tone |
+|---|---|
+| Notification | Noncritical event; informative. |
+| Confirmation | Explain consequences and options before commitment; helpful. Question title. |
+| Warning | Potential serious problem; helpful, state consequences and alternatives. |
+| Error | State failure, known cause/impact and recovery; apologetic without requiring an apology or blaming the user. |
+
+For these message dialogs, target a 3–5 word title (max 50 characters), main text max 30 words/200 characters, optional expanded text max 35 words/250 characters, and 1–2 word buttons (max 20 characters). Sentence case; no terminal punctuation on buttons or non-question titles. Use we only for a human Autodesk action, not a technical failure. Avoid vague Continue or OK actions where a specific action fits. Check current Weave button content patterns (internal access required).
+
+For web CTAs, use a specific verb, sentence case, and no terminal punctuation. Browser titles: title case, max 60 characters. Meta descriptions: complete sentences with relevant keywords, max 140 characters; include Autodesk if absent from browser title. Alt text: describe meaningful images or functional destinations; leave decorative images empty; max 128 characters. Consult the full source for exceptions.
+
+## Proposed web application patterns (pending content-team approval)
+| Surface | Approach |
+|---|---|
+| Page title | Name the destination or task; do not force marketing language. |
+| Page description | Add purpose, useful action, or relevant scope not already obvious. Omit when redundant. |
+| Section heading | Identify the information or task that follows. |
+| Button/link | Communicate the actual action or destination; match the approved design-system pattern. |
+| Field label/helper | Name the input; add requirements or examples only when useful. |
+| Empty state | Distinguish first use, no results, permissions, and failures; offer an available next step. |
+| Tooltip | Explain what an unfamiliar control does, without duplicating obvious labels. |
+| Inline validation | Explain the issue and a verified correction near the field. |
+| Toast/status | Communicate the outcome and any useful next action; don't claim completion before it occurs. |
+| Marketing/listing | Lead with relevant value and factual capabilities; substantiate claims. |
+
+Use only components and actions that exist. Do not impose dialog limits on unrelated web descriptions. Apply verified component-specific constraints; if they conflict with clarity or safety, flag the design issue. For full-page reviews consider the hierarchy and consistency across all fields, not individual strings alone.

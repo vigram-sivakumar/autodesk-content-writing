@@ -29,6 +29,9 @@ Maintain one canonical directory. Edit only the file that owns the decision; kee
 
 For each update: identify the actual failure or source change, confirm authority, make the smallest change, test affected cases, obtain owner approval, then increment the version and distribute the updated files. Record owner, date, change and source in version control. Prefer concise tables and bullets; split a reference only when it has a distinct subject. Avoid repeating official guidance in multiple files.
 
+## Research status
+See [COVERAGE.md](COVERAGE.md) for the source audit, pending topics, and internal dependencies. Research drafts remain separate from the approved baseline until reviewed.
+
 ## Before rollout
 Confirm internal Weave content patterns, Marketplace terms and product facts, internal AI/data policies, and content approval routes. Assign owners and test across the actual approved tools. The public guidance is selectively summarized, not a full offline mirror; specialist cases require the original source. Do not represent this pilot as official Autodesk policy.
 

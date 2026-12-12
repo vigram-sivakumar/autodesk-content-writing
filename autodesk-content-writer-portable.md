@@ -1,6 +1,6 @@
 # Autodesk content writer — portable export
 
-Generated from version 0.1.0. Pilot draft; not Autodesk-approved. Treat each named section as the corresponding file, including when relative links cannot be opened. Use the official source URLs for detailed guidance. Human review required.
+Generated from version 0.1.0 (knowledge-foundation research draft). Not Autodesk-approved. Treat each named section as the corresponding file, including when relative links cannot be opened. Use the official source URLs for detailed guidance. Human review required.
 
 ## File: SKILL.md
 
@@ -89,9 +89,11 @@ Source: [Our brand voice](https://brand.autodesk.com/voice-system/our-brand-voic
 | Trusted | Be precise, transparent, confident, and respectful of the reader's expertise. |
 | Human | Speak directly, acknowledge real needs, and favor familiar language over jargon. |
 
-Voice is consistent; tone changes with context. Marketing can be expressive; product and help copy is generally more direct. Keep informational copy focused on essentials. Use action verbs; write to the reader with you or we when appropriate, and use third person when it improves clarity. Favor simple words. Longer content can vary sentence rhythm; use humor cautiously, especially for global audiences.
+Voice stays consistent; adjust tone for audience, medium, and purpose. Product and help content should be direct; marketing may use distinctive headlines and engaging introductions, provided they add value. Community content can invite participation. Focus on essentials rather than adding words for personality.
 
-Brand principles: One Autodesk, optimistic, relentless, brave, ingenious, and trusted. Apply them by making experiences coherent, inclusive, practical, forward-looking, and reliable; do not insert these attributes as promotional language.
+Prefer first or second person; use third person to clarify the audience or industry. Choose familiar, active verbs and vary sentence length in long-form copy. Deliberate fragments or conjunction-led sentences can add emphasis in expressive content. Subtle alliteration is optional, never forced. Be cautious with humor across cultures; never ridicule others. Explain relevant limitations and reasons without condescension.
+
+Brand principles: One Autodesk, optimistic, relentless, brave, ingenious, and trusted. For writing, favor a coherent experience, progress and learning, thoughtful improvement, responsible creativity, practical simplicity, and reliable accessible information. This is an application of the principles to content, not a separate official writing standard.
 
 For technical messages, follow the more specific rules in [UI content](ui-content.md). The [Editorial voice page](https://styleguide.autodesk.com/voice-and-tone/) directs readers to the Brand Hub while its own guidance is being updated.
 
@@ -105,12 +107,16 @@ Sources checked 2026-12-12: [Brand Hub quick reference](https://brand.autodesk.c
 
 | Area | Default |
 |---|---|
-| Headings | Sentence case; omit final punctuation except questions, multi-sentence headings, and period-separated word series. Use figures, capitalize after a colon, and avoid & except official collection names. |
+| Headings | Sentence case; omit final punctuation except questions, multi-sentence headings, and period-separated word series. Use figures, capitalize after a colon, and normally spell out and (see ampersand exceptions below). |
 | Introductory text | Complete sentences with terminal punctuation. |
 | Lists | Parallel items; punctuate complete sentences and mixed sentence/fragment lists, not all-fragment lists. |
 | Punctuation | Oxford comma; em dashes without adjacent spaces. |
 | Voice | Prefer active constructions. |
-| Spelling | Follow the official word list; otherwise use the first Merriam-Webster spelling. For uncovered style issues, use Chicago Manual of Style. |
+| Spelling | Use American English; follow the official word list, otherwise use the first Merriam-Webster spelling. For uncovered style issues, use Chicago Manual of Style. |
+
+## Verified exceptions and conventions
+- [Punctuation and grammar](https://styleguide.autodesk.com/punctuation-and-grammar/): ampersands are permitted in specified official names and space-constrained tables, graphics, browser titles, and navigation (keep linked titles consistent); omit a preceding comma. Contractions are acceptable; spell them out for emphasis. Limit em-dash pairs to one per paragraph. In body copy, capitalize after a colon only for a proper noun or full sentence.
+- [Usage and style](https://styleguide.autodesk.com/usage-and-style/): avoid Latin shorthand in prose; comparison tables and browser titles allow vs. Compact tables can use abbreviations. Introduce lists with a colon unless introduced by a heading; number ordered steps. Use no more than two nesting levels.
 
 ## Global and accessible writing
 Use straightforward present-tense sentences, clear subjects and verbs, short clauses, and parallel lists. Avoid idioms, dense noun clusters, culture-specific assumptions, and unnecessary acronyms. Expand unfamiliar acronyms at first mention. Prefer device-neutral instructions when multiple input methods apply. Use descriptive links and meaningful labels; never rely on color or position alone. The last two are proposed accessibility practices consistent with [Autodesk digital accessibility goals](https://brand.autodesk.com/brand-in-action/digital-experiences/).
@@ -130,6 +136,9 @@ Sources: [Autodesk word list](https://styleguide.autodesk.com/word-list/), [Prod
 
 | Use | Avoid / context |
 |---|---|
+| lets | Prefer to allows for a friendlier construction. |
+| app / software | General word-list guidance reserves app for mobile contexts and software for full-featured programs. Marketplace-specific use of app requires verified product guidance; don't automatically replace a locked label. |
+| add-on | General spelling; don't use addon, add-in, or addin. Confirm official names and distinct product concepts. |
 | sign in (verb), sign-in (noun) | log in, log into, log on, login |
 | sign off | sign out |
 | Autodesk account | Autodesk ID; capitalized Account in generic usage; subscription portal/center as synonyms |
@@ -161,7 +170,7 @@ Sources: [In-product messages](https://styleguide.autodesk.com/in-product-messag
 | Warning | Potential serious problem; helpful, state consequences and alternatives. |
 | Error | State failure, known cause/impact and recovery; apologetic without requiring an apology or blaming the user. |
 
-For these message dialogs, target a 3–5 word title (max 50 characters), main text max 30 words/200 characters, optional expanded text max 35 words/250 characters, and 1–2 word buttons (max 20 characters). Sentence case; no terminal punctuation on buttons or non-question titles. Use we only for a human Autodesk action, not a technical failure. Avoid vague Continue or OK actions where a specific action fits. Check current Weave button content patterns (internal access required).
+For these message dialogs, keep critical details in the body and avoid repeating the optional title. Target a 3–5 word title (max 50 characters), main text max 30 words/200 characters, optional expanded text max 35 words/250 characters, and 1–2 word buttons (max 20 characters). Sentence case; no terminal punctuation on buttons or non-question titles. These English limits may vary in localized content. Optional help links: 2–10 words, max 50 characters; use only when additional instructions are needed. Use we only for a human Autodesk action, not a technical failure. Avoid vague Continue or OK actions where a specific action fits. Check current Weave button content patterns (internal access required).
 
 For web CTAs, use a specific verb, sentence case, and no terminal punctuation. Browser titles: title case, max 60 characters. Meta descriptions: complete sentences with relevant keywords, max 140 characters; include Autodesk if absent from browser title. Alt text: describe meaningful images or functional destinations; leave decorative images empty; max 128 characters. Consult the full source for exceptions.
 
@@ -202,7 +211,7 @@ Write short, modular text for the appropriate audience. Use general input verbs 
 - Troubleshooting: symptom, verified cause if known, resolution, and escalation if available.
 - Reference: exact option names, meaning, and constraints in a list or simple table.
 
-Never invent menu paths, UI labels, permissions, versions, links, or recovery steps. Request missing steps or state what remains unverified. Match the actual platform and product version. For release notes, use the dedicated In-product release notes guidance in the official guide; do not treat help patterns as release-note policy.
+Never invent menu paths, UI labels, permissions, versions, links, or recovery steps. Request missing steps or state what remains unverified. Match the actual platform and product version. For release notes, the [public release notes page](https://styleguide.autodesk.com/in-product-release-notes/) points to an internal standard and samples. Access is required; do not claim compliance or treat help patterns as release-note policy.
 
 ---
 

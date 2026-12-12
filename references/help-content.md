@@ -15,4 +15,4 @@ Write short, modular text for the appropriate audience. Use general input verbs 
 - Troubleshooting: symptom, verified cause if known, resolution, and escalation if available.
 - Reference: exact option names, meaning, and constraints in a list or simple table.
 
-Never invent menu paths, UI labels, permissions, versions, links, or recovery steps. Request missing steps or state what remains unverified. Match the actual platform and product version. For release notes, use the dedicated In-product release notes guidance in the official guide; do not treat help patterns as release-note policy.
+Never invent menu paths, UI labels, permissions, versions, links, or recovery steps. Request missing steps or state what remains unverified. Match the actual platform and product version. For release notes, the [public release notes page](https://styleguide.autodesk.com/in-product-release-notes/) points to an internal standard and samples. Access is required; do not claim compliance or treat help patterns as release-note policy.

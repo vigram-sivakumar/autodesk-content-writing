@@ -4,6 +4,9 @@ Sources: [Autodesk word list](https://styleguide.autodesk.com/word-list/), [Prod
 
 | Use | Avoid / context |
 |---|---|
+| lets | Prefer to allows for a friendlier construction. |
+| app / software | General word-list guidance reserves app for mobile contexts and software for full-featured programs. Marketplace-specific use of app requires verified product guidance; don't automatically replace a locked label. |
+| add-on | General spelling; don't use addon, add-in, or addin. Confirm official names and distinct product concepts. |
 | sign in (verb), sign-in (noun) | log in, log into, log on, login |
 | sign off | sign out |
 | Autodesk account | Autodesk ID; capitalized Account in generic usage; subscription portal/center as synonyms |

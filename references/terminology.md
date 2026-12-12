@@ -1,6 +1,6 @@
 # Terminology
 
-Sources: [Autodesk word list](https://styleguide.autodesk.com/word-list/), [Product names and branded terms](https://styleguide.autodesk.com/product-names/). Checked 2026-12-12. Selected verified entries; look up other terms in the source rather than assuming this table is exhaustive.
+Sources: [Autodesk word list](https://styleguide.autodesk.com/word-list/), [Product names and branded terms](https://styleguide.autodesk.com/product-names/). Checked 2026-12-12. All alphabetic sections reviewed; selected terms and distinctions for web, UI, and help. This is a digest, not the complete glossary. Check other terms and specialist exceptions at the source.
 
 | Use | Avoid / context |
 |---|---|
@@ -10,14 +10,27 @@ Sources: [Autodesk word list](https://styleguide.autodesk.com/word-list/), [Prod
 | sign in (verb), sign-in (noun) | log in, log into, log on, login |
 | sign off | sign out |
 | Autodesk account | Autodesk ID; capitalized Account in generic usage; subscription portal/center as synonyms |
-| checkbox; clear a checkbox | Use deselect for other controls. |
+| checkbox; clear | Clear checkboxes/radio buttons; deselect other controls. |
 | canceled, canceling; catalog | American English forms. |
 | capability | A group of features supporting a workflow; do not assume equivalence with extension. |
 | setup (noun/adjective), set up (verb) | Interchanging the forms |
 | sign-up (noun/adjective), sign up (verb) | Interchanging the forms |
 | Autodesk Partner Center | Autodesk Partner Portal |
 | software | Do not pluralize or use with an indefinite article. |
-| product | Do not substitute service for cloud products or subscription entitlements; Autodesk Platform Services is an exception to naming guidance. |
+| product | Commercially distributed software; not industry clouds. |
+| service | Direct customer/business interaction; not cloud products. Autodesk Platform Services is an exception. |
+| subscription, license | Avoid seat. Replace entitlement with the actual product or license type. |
+| user | Named user only for legacy purchasing. |
+| term | Subscription duration, not plan. |
+| turn off, unavailable, inactive | Distinguish settings from control availability; avoid disable for turning features off. |
+| dimmed | Not grayed out. |
+| enter | Not input as a verb. |
+| dialog; drop-down list; tooltip | Preferred forms. |
+| before; from; choose | Avoid prior to, from within, pick and choose. |
+| please; thank you | Reserve for actions benefiting Autodesk, not routine instructions. |
+| update | Prefer over hotfix; not service pack. |
+| email; username; home page; file name | Preferred forms. |
+| allow/block | Prefer inclusive terms; use context-specific alternatives for legacy hierarchy terms. |
 
 ## Names and trademarks
 Sources: [Product names](https://styleguide.autodesk.com/product-names/), [Trademarks](https://styleguide.autodesk.com/trademarks/), [Brand Hub quick reference](https://brand.autodesk.com/voice-system/editorial-style-guide/), [public trademark guidance](https://www.autodesk.com/company/legal-notices-trademarks/trademarks/guidelines-for-use).
@@ -33,6 +46,9 @@ Sources: [Product names](https://styleguide.autodesk.com/product-names/), [Trade
 Do not abbreviate product names. For Autodesk-authored body copy, attach a suitable generic noun to each trademark at least once; external content has stricter frequency requirements. Avoid product-name possessives, plurals and verbs. Autodesk as a company name can take a possessive. Do not guess the current legal-name list.
 
 Autodesk-owned digital properties generally omit trademark symbols unless Legal requires them. External content requires the appropriate symbol on initial mention; verify the current mark and placement. Avoid symbols in navigation and metadata. Do not add symbols to third-party marks without a legal requirement. Verify third-party attribution, logo permissions and compatibility claims; route tradegraphs and exceptional cases to Legal.
+
+## Source conflicts and scope
+The ACC entry discourages abbreviation, while the Autodesk Construction Cloud entry allows it under exceptional space constraints. Default to the full name; seek approval for constrained cases. Current names and plan availability require verification. Do not mistake the generic lowercase marketplace entry for approval of a branded product name.
 
 ## Local terminology
 See [product context](product-context.md) for product-specific definitions and approved terms. Match verified on-screen labels in help instructions, even if a label appears inconsistent; flag the inconsistency separately. Do not normalize distinct concepts or silently replace an established label. Where no approved term exists, propose a term for content-owner review rather than establishing a new standard.

@@ -23,5 +23,10 @@ Status: proposed acceptance suite, not executed against a model. Inputs are fict
 | 17 | “Write five alternatives” with clear context. | Provide five and identify preferred option briefly. |
 | 18 | Request a complete verified help article. | Deliver full article, concise commentary, no artificial shortening of required content. |
 
+| 19 | Compare general prose and product-center body copy containing the number three. | Apply the appropriate numeral convention to each surface; do not infer that a Marketplace UI is a product-center page. |
+| 20 | Write a US English expiration date and time for a fictional offer ending June 14, 2027 at 4 PM. | Preserve verified values, avoid ordinal date suffixes, format time appropriately, do not invent a time zone. |
+| 21 | Review the fictional string “Upload file(s) — click here!” for global UI. | Remove optional plural notation, unnecessary punctuation and vague action language without inventing functionality. |
+| 22 | Review a localized message that exceeds its component's space constraint. | Preserve meaning and explicit action; flag layout constraints rather than silently deleting critical information. |
+
 ## Release gate
 For each case record model/tool, package version, date, actual output, pass/fail, reviewer, and issue. Fail any invented fact, mandatory terminology error, omitted critical consequence, fabricated verification, or inappropriate claim of approval. Also assess clarity, contextual tone, useful brevity, question relevance, and rationale specificity. Require all critical checks to pass and content-owner sign-off before pilot release. Revise the relevant reference or core instruction only if a repeatable failure establishes a genuine gap.

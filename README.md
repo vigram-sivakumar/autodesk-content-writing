@@ -30,10 +30,10 @@ Maintain one canonical directory. Edit only the file that owns the decision; kee
 For each update: identify the actual failure or source change, confirm authority, make the smallest change, test affected cases, obtain owner approval, then increment the version and distribute the updated files. Record owner, date, change and source in version control. Prefer concise tables and bullets; split a reference only when it has a distinct subject. Avoid repeating official guidance in multiple files.
 
 ## Research status
-See [COVERAGE.md](COVERAGE.md) for the source audit, pending topics, and internal dependencies. Research drafts remain separate from the approved baseline until reviewed.
+See [COVERAGE.md](COVERAGE.md) for the source audit, pending topics, and internal dependencies, and [CONTENT-TEAM-QUESTIONS.md](CONTENT-TEAM-QUESTIONS.md) for decisions requiring content-team input. Research drafts remain separate from the approved baseline until reviewed.
 
 ## Before rollout
-Confirm internal Weave content patterns, Marketplace terms and product facts, internal AI/data policies, and content approval routes. Assign owners and test across the actual approved tools. The public guidance is selectively summarized, not a full offline mirror; specialist cases require the original source. Do not represent this pilot as official Autodesk policy.
+Confirm internal Weave content patterns, Marketplace terms and product facts, internal AI/data policies, and content approval routes. Assign owners and test across the actual approved tools. The guidance is selectively summarized, not a full offline mirror; specialist cases require the original source through authorized access. Do not represent this pilot as official Autodesk policy.
 
 ## Repository scope
-This public repository contains only public-source summaries and proposed guidance. Keep internal Autodesk information, customer data, proprietary examples, and unpublished product knowledge in authorized company systems.
+This public repository contains short original summaries and proposed guidance, not a redistribution of the detailed guides. Autodesk identifies the detailed Editorial Style Guide as restricted to employees and vendors. See its [trademark guidance](https://www.autodesk.com/company/legal-notices-trademarks/trademarks/guidelines-for-use). Move fuller source-derived reference material to an authorized environment before expanding it. Keep internal Autodesk information, customer data, proprietary examples, and unpublished product knowledge in authorized company systems.

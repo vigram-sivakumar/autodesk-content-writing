@@ -1,6 +1,6 @@
 # Autodesk content writer
 
-Version: 0.1.1-draft.4 · Status: evaluation draft (not released) · Public sources checked: 2026-12-12
+Version: 0.1.1-draft.5 · Status: evaluation draft (not released) · Public sources checked: 2026-12-12
 
 An AI content design skill for Autodesk customer-facing web experiences, Marketplace UI and help content. This is a proposed working package, not an Autodesk-approved standard. Human approval remains required.
 
@@ -9,7 +9,7 @@ An AI content design skill for Autodesk customer-facing web experiences, Marketp
 - In an approved chat tool without skill support, attach the generated [autodesk-content-writer-portable.md](autodesk-content-writer-portable.md). Alternatively attach all three core files and relevant references. Say: “Use the attached content-writing skill for this conversation.”
 - Then describe the task naturally. A title, user goal, available actions and constraints are usually enough. For a review, include the existing copy and surrounding context if available.
 - Example: “Write a description for Published apps. Publishers can edit app details and see publication status.”
-- Use company-approved tools and data handling practices. Review and validate drafts before publication.
+- Use company-approved tools and data handling practices. Review and validate drafts before publication. External research is restricted to registered references and explicitly authorized task sources; maintain the product-source allowlist in `references/product-context.md`.
 
 ## Maintain
 | File | Owns | Suggested owner |

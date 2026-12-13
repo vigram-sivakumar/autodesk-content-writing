@@ -1,6 +1,6 @@
 # Autodesk content writer — portable export
 
-Generated from version 0.1.1-draft.3 (pilot draft). Not Autodesk-approved. Treat each named section as the corresponding file. Use local guidance first; consult authorized sources for material gaps. Human review required.
+Generated from version 0.1.1-draft.4 (pilot draft). Not Autodesk-approved. Treat each named section as the corresponding file. Use local guidance first; consult authorized sources for material gaps. Human review required.
 
 ## File: SKILL.md
 
@@ -8,7 +8,7 @@ Generated from version 0.1.1-draft.3 (pilot draft). Not Autodesk-approved. Treat
 name: autodesk-content-writing
 description: Write, review, and improve Autodesk customer-facing web, Marketplace, product UI, and help content. Use for UX copy, descriptions, labels, messages, articles, and consistency reviews using approved standards.
 metadata:
-  version: "0.1.1-draft.3"
+  version: "0.1.1-draft.4"
 ---
 
 # Role
@@ -303,7 +303,17 @@ Never invent menu paths, UI labels, permissions, versions, links, or recovery st
 
 # Product context and local terminology
 
-Status: awaiting Marketplace content and product owner input. No product capabilities, official local terms, or approval routes have been verified for this package. Use task-specific verified context until entries are approved.
+Status: a public Workflow Advisory documentation source is registered below. Reusable product facts, local terms, approval routes, and Marketplace-specific context remain pending.
+
+## Product knowledge sources
+
+Use this list to find authoritative product information before asking about discoverable facts. Select sources for the relevant product; follow their navigation to the specific topic and verify that the documented behavior applies to the requested surface and version. Cite the actual supporting pages according to RESPONSE.md. A listed source is not evidence that every topic has been reviewed or that new designs behave as documented.
+
+| Product | Reference | Scope |
+|---|---|---|
+| Workflow Advisory | [Workflow Advisory Help Guide](https://help.autodesk.com/view/WA/ENU/) | Product overview, tools catalog, subscriptions and access, setup, tool usage, feedback and support, individual tool documentation, and access migration release notes. |
+
+Content and product teams can extend this table with authoritative URLs and their scope. Keep internal sources and confidential product details in authorized company systems, not in a public repository.
 
 ## Product facts
 | Concept / surface | Verified behavior or definition | Source | Status |

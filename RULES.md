@@ -10,7 +10,7 @@
 Before returning a draft, check:
 - Facts and intended meaning: no invented features, actions, outcomes, policies, or benefits; no unsupported claims.
 - Consistency: one term per concept, correct product names and verified control identity; preserve locked wording, and apply documented help-formatting exceptions without changing the actual UI.
-- Suitability: relevant, clear, inclusive, accessible, localizable, and appropriate for the user and surface.
+- Suitability and effectiveness: clear, inclusive, accessible, localizable, and appropriate for the user and surface. Check whether the copy communicates the most useful verified information in natural, specific language and whether the elements work together to support the user's goal.
 - Compliance: apply the relevant voice, editorial, terminology, content pattern, and explicit constraints.
 - Risk: flag unverified legal, pricing, security, privacy, entitlement, or irreversible-action claims for the responsible human reviewer.
 

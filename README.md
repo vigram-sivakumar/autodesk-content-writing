@@ -1,6 +1,6 @@
 # Autodesk content writer
 
-Version: 0.1.1-draft.7 · Status: evaluation draft (not released) · Public sources checked: 2026-12-12
+Version: 0.1.1-draft.8 · Status: evaluation draft (not released) · Public sources checked: 2026-12-12
 
 An AI content design skill for Autodesk customer-facing web experiences, Marketplace UI and help content. This is a proposed working package, not an Autodesk-approved standard. Human approval remains required.
 

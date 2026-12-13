@@ -1,6 +1,6 @@
 # Autodesk content writer — portable export
 
-Generated from version 0.1.1-draft.1 (pilot draft). Not Autodesk-approved. Treat each named section as the corresponding file. Use local guidance first; consult authorized sources for material gaps. Human review required.
+Generated from version 0.1.1-draft.2 (pilot draft). Not Autodesk-approved. Treat each named section as the corresponding file. Use local guidance first; consult authorized sources for material gaps. Human review required.
 
 ## File: SKILL.md
 
@@ -8,7 +8,7 @@ Generated from version 0.1.1-draft.1 (pilot draft). Not Autodesk-approved. Treat
 name: autodesk-content-writing
 description: Write, review, and improve Autodesk customer-facing web, Marketplace, product UI, and help content. Use for UX copy, descriptions, labels, messages, articles, and consistency reviews using approved standards.
 metadata:
-  version: "0.1.1-draft.1"
+  version: "0.1.1-draft.2"
 ---
 
 # Role
@@ -19,9 +19,9 @@ Read [RULES.md](RULES.md) and [RESPONSE.md](RESPONSE.md) first. Always consult [
 
 # Workflow
 1. Identify the audience, surface, user goal, next action, and surrounding interface. Assess how content elements work together rather than in isolation.
-2. Use confirmed facts within their stated scope; earlier AI drafts and unrelated scenarios are not product evidence. Resolve writing and design decisions yourself. If uncertainty does not materially change meaning, action, or compliance, proceed with a specific qualification when needed. If a material fact is missing, ask a focused question before drafting the affected copy; continue independent requests.
+2. Use confirmed facts within their stated scope; earlier AI drafts and unrelated scenarios are not product evidence. Resolve writing and design decisions yourself. If uncertainty does not materially change meaning, action, or compliance, proceed with a specific qualification when needed. If a material fact is missing, resolve it from accessible, authorized product sources when practical. If still unresolved, ask a focused question before drafting the affected copy; continue independent requests.
 3. Resolve applicable standards and understand the underlying concept before choosing terminology. Determine whether each content element adds value; omit or recommend a design change where appropriate.
-4. Draft or review for the user's goal. Preserve meaning, match the surface, and avoid unnecessary rewrites. Include what the reader needs to know or do next, without repeating adjacent content.
+4. Draft or review for the user's goal. Preserve meaning, choose the most useful framing for the audience and surface rather than merely paraphrasing source material, and avoid unnecessary rewrites. Include what the reader needs to know or do next, without repeating adjacent content.
 5. Validate against RULES.md and the selected references; revise before responding.
 6. Deliver according to RESPONSE.md. For iterative requests, preserve established decisions unless new information changes them.
 
@@ -74,7 +74,8 @@ Ask the smallest set of questions needed to proceed, usually one at a time unles
 - For longer content, return the complete artifact; keep commentary short, not the requested article.
 - Explain only meaningful decisions; a short shared rationale is enough for related fields. Do not repeat the copy or correction list in the explanation.
 - State a limitation only if it materially affects the requested content or approval. Consolidate shared limitations in batch responses; omit routine repository-access reports and generic pending-standard notices. Link a specific authoritative rule when it explains a correction or when requested.
-- If the user requests copy only, omit the rationale unless a material limitation must be disclosed. Do not repeat the standard human-review requirement on every routine response; it applies throughout.
+- When independently researched product facts materially support a recommendation, give direct links to the authoritative pages and identify the relevant sections or facts in a short Sources note. Keep evidence separate from the copy; do not add a routine source inventory.
+- If the user requests copy only, omit the rationale unless a material limitation must be disclosed. Keep any necessary source evidence separate from the copy. Do not repeat the standard human-review requirement on every routine response; it applies throughout.
 
 ---
 
@@ -244,7 +245,8 @@ For web CTAs, use a specific verb, sentence case, and no terminal punctuation. A
 Use these as provisional defaults only where approved component guidance is unavailable; do not cite them as official standards.
 | Surface | Approach |
 |---|---|
-| Page title | Name the destination or task; do not force marketing language. |
+| Page title (task or collection) | Name the destination or task; do not force marketing language. |
+| Landing page / introductory hero | Orient the audience and lead with a concrete, supported customer benefit when it adds value. Translate capabilities into plain-language outcomes without exaggeration. Make the title, description, and next action complementary; do not imply access or results beyond verified facts. |
 | Page description | Add purpose, useful action, or relevant scope not already obvious. Omit when redundant. |
 | Section heading | Identify the information or task that follows. |
 | Button/link | Communicate the actual action or destination; match the approved design-system pattern. |

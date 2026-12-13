@@ -26,7 +26,8 @@ For web CTAs, use a specific verb, sentence case, and no terminal punctuation. A
 Use these as provisional defaults only where approved component guidance is unavailable; do not cite them as official standards.
 | Surface | Approach |
 |---|---|
-| Page title | Name the destination or task; do not force marketing language. |
+| Page title (task or collection) | Name the destination or task; do not force marketing language. |
+| Landing page / introductory hero | Orient the audience and lead with a concrete, supported customer benefit when it adds value. Translate capabilities into plain-language outcomes without exaggeration. Make the title, description, and next action complementary; do not imply access or results beyond verified facts. |
 | Page description | Add purpose, useful action, or relevant scope not already obvious. Omit when redundant. |
 | Section heading | Identify the information or task that follows. |
 | Button/link | Communicate the actual action or destination; match the approved design-system pattern. |
